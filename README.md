@@ -248,8 +248,8 @@ We provide two variants of the **AdaFocal** weights on HuggingFace. You can inst
 
 | Model Variant | Component Type | R<sub>ID</sub>@1 (Avg) | R@1 (Avg) | R@5 (Avg) | Overall Avg | Weights Download |
 |:---|:---:|:---:|:---:|:---:|:---:|:---:|
-| **AdaFocal (Scalar $\beta$)** | Default Configuration | 81.52 | 63.08 | 90.98 | **78.53** | [🤗 Download](https://huggingface.co/HaHaJun1101/AdaFocal/blob/main/adafocal_scalar.pt) |
-| **AdaFocal (Vector $\vec{\beta}$)** | Vector Ablation | 81.99 | 63.06 | 91.35 | **78.80** | [🤗 Download](https://huggingface.co/HaHaJun1101/AdaFocal/blob/main/adafocal_vector.pt) |
+| **AdaFocal (Scalar $\beta$)** | Default Configuration | 81.43 | 62.76 | 91.21 | **78.47** | [🤗 Download](https://huggingface.co/HaHaJun1101/AdaFocal/blob/main/adafocal_scalar.pt) |
+| **AdaFocal (Vector $\vec{\beta}$)** | Vector Ablation | 81.98 | 63.06 | 91.37 | **78.80** | [🤗 Download](https://huggingface.co/HaHaJun1101/AdaFocal/blob/main/adafocal_vector.pt) |
 
 ---
 
